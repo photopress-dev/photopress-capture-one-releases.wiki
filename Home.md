@@ -2,7 +2,7 @@
 
 PhotoPress for Capture One publishes images from Capture One to WordPress websites, and updates them later without breaking the pages they appear on. It works with the [PhotoPress](https://photopress.io) WordPress plugin.
 
-![The PhotoPress tab of Capture One's Publish dialog](images/publish-tab.png)
+![PhotoPress in Capture One's Publish menu](images/hero.png)
 
 ## Getting started
 
