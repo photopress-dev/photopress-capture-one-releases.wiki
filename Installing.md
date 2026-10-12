@@ -1,0 +1,31 @@
+# Installing
+
+## Requirements
+
+| | |
+|---|---|
+| **Capture One** | 16, on macOS 12 or later (Apple silicon or Intel) |
+| **WordPress** | 6.6 or later |
+| **PhotoPress** | The PhotoPress WordPress plugin, installed and active on the site |
+| **WordPress account** | One that can upload media: Author role or higher |
+
+## Install
+
+1. Download the latest `PhotoPress-x.y.z.zip` from [Releases](https://github.com/photopress-dev/photopress-capture-one-releases/releases/latest).
+2. Unzip it.
+3. Double-click **PhotoPress.coplugin**. Capture One installs it. You can also install it from **Capture One › Settings › Plugins**.
+4. Restart Capture One if it asks you to.
+
+PhotoPress then appears in Capture One's plugin list:
+
+![PhotoPress in Capture One's plugin list](images/plugin-list.png)
+
+## Updating
+
+Download and install the new version the same way. It replaces the old one, and keeps your websites, passwords and Publish options.
+
+## Uninstalling
+
+In **Capture One › Settings › Plugins**, select PhotoPress and remove it. Your websites' application passwords stay in your Mac's Keychain under "PhotoPress for Capture One"; delete them in Keychain Access if you want them gone.
+
+Next: [Setting up a website](Setting-up-a-website).
