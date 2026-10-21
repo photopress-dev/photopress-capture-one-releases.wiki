@@ -9,6 +9,7 @@ PhotoPress for Capture One publishes images from Capture One to WordPress websit
 1. [Installing](Installing): requirements, download and install.
 2. [Setting up a website](Setting-up-a-website): an application password, adding the site in Capture One, and Test Connection.
 3. [Publishing](Publishing): the Publish dialog, option by option.
+4. [License](License): the 14-day trial, and activating your license.
 
 ## Features
 

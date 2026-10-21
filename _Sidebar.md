@@ -4,6 +4,7 @@
 - [Installing](Installing)
 - [Setting up a website](Setting-up-a-website)
 - [Publishing](Publishing)
+- [License](License)
 
 **Features**
 - [Updating images](Updating-images)

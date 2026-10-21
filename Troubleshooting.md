@@ -4,6 +4,10 @@
 
 In **Capture One › Settings › Plugins › PhotoPress**, choose the website and click **Test Connection**. It names most problems with the site, the login and PhotoPress. See [Setting up a website](Setting-up-a-website#3-test-connection).
 
+## "PhotoPress needs a license."
+
+The trial has ended, or your license can't be used any more. The message says which. See [If your license stops working](License#if-your-license-stops-working).
+
 ## The success notification doesn't appear
 
 On current versions of macOS, Capture One's "publish finished" notifications for plugins can be blocked by macOS, even with notifications allowed. This is a Capture One issue, not the plugin's. The images are still published; errors are always shown. Check the result in your WordPress Media Library, or in the plugin's log.
