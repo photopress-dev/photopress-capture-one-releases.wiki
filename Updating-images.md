@@ -24,6 +24,7 @@ WordPress changes some names when it saves an upload: spaces become hyphens, and
 So:
 
 - **Keep Capture One's output name the same as the image name.** Rename the image in Capture One and the next publish adds a new image.
+- **Keep the File name suffix the same.** With a suffix, `IMG_1234.jpg` is published and matched as `IMG_1234.pa.jpg`. Change it and the next publish adds new images. Images published before you set a suffix are still updated.
 - **Images you uploaded to WordPress yourself are matched too**, if they have the same name.
 - `IMG_1234-1.jpg`, which is how WordPress names a second upload of the same name, is a different image.
 

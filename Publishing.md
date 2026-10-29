@@ -35,8 +35,11 @@ How images that are already on the site are handled. See [Updating images](Updat
 | **Update image meta-data** | On | When an image is updated, PhotoPress reads its keywords and alt text again from the new file. Turn off to keep an image's terms and hand-written alt text. |
 | **Update alt text and caption usage** | On | When an image is updated, every post and gallery showing it gets its current alt text and caption. |
 | **Duplicate existing images** | Off | Upload images as new copies instead of updating the ones already on the site. |
+| **File name suffix** | Empty | Text added to the file name after a dot: `pa` publishes `IMG_1234.jpg` as `IMG_1234.pa.jpg`. |
 
 The first two are shown only when **Duplicate existing images** is off, since they only apply to updates.
+
+Images are matched by file name, so keep the suffix the same once you've used it. After a change, images published with the old suffix are uploaded again as new ones. Images published before you set a suffix are still updated. WordPress adds an underscore to a suffix that looks like a file type, such as `web`: the file is stored as `IMG_1234.web_.jpg`. To avoid that, use something like `web-2560`.
 
 ## Processing tabs
 
