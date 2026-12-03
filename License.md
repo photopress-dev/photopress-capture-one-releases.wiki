@@ -25,7 +25,7 @@ If you can't get to the old Mac any more, sign in to [Polar's customer portal](h
 
 ## New versions
 
-A license is for one major version: a version 1 license works with every 1.x release. Version 2 will need a new license, and the plugin will say so when you update. If you'd rather not upgrade, keep using version 1: your license keeps working with it, and earlier releases stay on the [Releases](https://github.com/photopress-dev/photopress-capture-one-releases/releases) page.
+A license is for one major version: a version 1 license works with every 1.x release. Version 2 will need a new license, and the plugin will say so when you update. If you'd rather not upgrade, keep using version 1: it keeps working with your license for as long as your site's WordPress and PhotoPress support it (if they stop, the plugin says so), and earlier releases stay on the [Releases](https://github.com/photopress-dev/photopress-capture-one-releases/releases) page.
 
 ## Working offline
 
@@ -43,4 +43,5 @@ The **License** tab, and the message when publishing is refused, say why:
 | "This license key was not found." | Check the key for typos; copy and paste it from Polar's customer portal. |
 | "This license key is not for PhotoPress for Capture One." | It's a key for another product, such as PhotoPress for Lightroom Classic, or for another version of this one. |
 | "Your license key is for another version of PhotoPress for Capture One." | You've updated to a new major version. Buy a license for it, or go back to the version your license is for. |
+| "This version of PhotoPress for Capture One no longer works with this site." | The site's PhotoPress for WordPress has been updated past what this version supports. Update to the version the message names. |
 | "The license could not be checked for 14 days." | Connect to the internet and publish again. |
