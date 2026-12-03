@@ -6,14 +6,14 @@ A license is for PhotoPress for Capture One only. PhotoPress for Lightroom Class
 
 ## Buy a license
 
-Open **Capture One › Settings › Plugins**, select **PhotoPress**, choose the **License** tab, and click **Buy a License**. You'll get your license key by email after checkout.
+Open **Capture One › Settings › Plugins**, select **PhotoPress**, choose the **License** tab, and click **Buy a License**. Checkout is run by Polar, which handles the payment and any sales tax. After checkout, your license key is in Polar's customer portal: the receipt email links to it.
 
 ## Activate it
 
 1. In **Capture One › Settings › Plugins › PhotoPress**, choose the **License** tab.
 2. Paste your key into **License key**, and click **Activate**.
 
-The status then says who it's licensed to, and how many of its activations are used. Your Mac needs to be online to activate.
+The status then says who it's licensed to, and how many computers the license covers. Your Mac needs to be online to activate.
 
 While you're in the trial, the Publish dialog shows how many days are left.
 
@@ -21,7 +21,7 @@ While you're in the trial, the Publish dialog shows how many days are left.
 
 A license can be activated on **two Macs**, for example a desktop and a laptop. To move it to a new Mac, click **Deactivate on This Computer** on the old one first. That frees the activation for the new one.
 
-If you can't get to the old Mac any more, [ask for help](https://github.com/photopress-dev/photopress-capture-one-releases/issues/new/choose) and we'll free it.
+If you can't get to the old Mac any more, sign in to Polar's customer portal (the link is in your receipt email) and deactivate it there, or [ask for help](https://github.com/photopress-dev/photopress-capture-one-releases/issues/new/choose) and we'll free it. A Mac deactivated in the portal stops publishing at its next license check; entering the key there activates it again.
 
 ## New versions
 
@@ -37,9 +37,10 @@ The **License** tab, and the message when publishing is refused, say why:
 
 | Message | |
 |---|---|
-| "This license key has reached the activation limit." | It's active on two Macs already. Deactivate it on one of them. |
-| "This license key is expired" or "… disabled" | The license has ended, or was refunded. Buy a new one, or [ask for help](https://github.com/photopress-dev/photopress-capture-one-releases/issues/new/choose). |
-| "license_key not found." | Check the key for typos; copy and paste it from the email. |
+| "The license key could not be activated: License key activation limit already reached." | It's active on two Macs already. Deactivate it on one of them, in the plugin or in Polar's customer portal. |
+| "The license key could not be activated: …" for another reason | The license is disabled, or was refunded. [Ask for help](https://github.com/photopress-dev/photopress-capture-one-releases/issues/new/choose). |
+| "The license key is no longer valid on this computer" | It was deactivated (perhaps in Polar's customer portal), disabled or refunded. Enter the key again to activate it; if that's refused, [ask for help](https://github.com/photopress-dev/photopress-capture-one-releases/issues/new/choose). |
+| "This license key was not found." | Check the key for typos; copy and paste it from Polar's customer portal. |
 | "This license key is not for PhotoPress for Capture One." | It's a key for another product, such as PhotoPress for Lightroom Classic, or for another version of this one. |
 | "Your license key is for another version of PhotoPress for Capture One." | You've updated to a new major version. Buy a license for it, or go back to the version your license is for. |
 | "The license could not be checked for 14 days." | Connect to the internet and publish again. |
