@@ -24,7 +24,7 @@ The plugin works for 14 days from first use. After that, publishing needs a [lic
 
 ## Updating
 
-Download and install the new version the same way. It replaces the old one, and keeps your websites, passwords, Publish options and license.
+The plugin tells you when a new version is out, in the Publish dialog and on the **License** tab, with a **Download** link. It checks about once a week, after you publish. Download and install the new version the same way. It replaces the old one, and keeps your websites, passwords, Publish options and license.
 
 ## Uninstalling
 
