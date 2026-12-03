@@ -6,7 +6,7 @@ A license is for PhotoPress for Capture One only. PhotoPress for Lightroom Class
 
 ## Buy a license
 
-Open **Capture One › Settings › Plugins**, select **PhotoPress**, choose the **License** tab, and click **Buy a License**. Checkout is run by Polar, which handles the payment and any sales tax. Polar then emails you an order confirmation. The key isn't in the email: click its link to Polar's customer portal (or go to [polar.sh/photopress/portal](https://polar.sh/photopress/portal)), sign in with the email address you bought with, and copy your license key from there.
+Open **Capture One › Settings › Plugins**, select **PhotoPress**, choose the **License** tab, and click **Buy a License**. Checkout is run by Polar, which handles the payment and any sales tax. Your license key is shown on the page right after checkout. Copy it from there. It isn't in Polar's order confirmation email, but the email links to Polar's customer portal ([polar.sh/photopress/portal](https://polar.sh/photopress/portal)), where you can sign in with the email address you bought with and find your key any time.
 
 ## Activate it
 
