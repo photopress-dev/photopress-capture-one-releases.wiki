@@ -6,7 +6,7 @@ A license is for PhotoPress for Capture One only. PhotoPress for Lightroom Class
 
 ## Buy a license
 
-Open **Capture One › Settings › Plugins**, select **PhotoPress**, choose the **License** tab, and click **Buy a License**. Checkout is run by Polar, which handles the payment and any sales tax. After checkout, your license key is in Polar's customer portal: the receipt email links to it.
+Open **Capture One › Settings › Plugins**, select **PhotoPress**, choose the **License** tab, and click **Buy a License**. Checkout is run by Polar, which handles the payment and any sales tax. Polar then emails you an order confirmation. The key isn't in the email: click its link to Polar's customer portal (or go to [polar.sh/photopress/portal](https://polar.sh/photopress/portal)), sign in with the email address you bought with, and copy your license key from there.
 
 ## Activate it
 
@@ -21,7 +21,7 @@ While you're in the trial, the Publish dialog shows how many days are left.
 
 A license can be activated on **two Macs**, for example a desktop and a laptop. To move it to a new Mac, click **Deactivate on This Computer** on the old one first. That frees the activation for the new one.
 
-If you can't get to the old Mac any more, sign in to Polar's customer portal (the link is in your receipt email) and deactivate it there, or [ask for help](https://github.com/photopress-dev/photopress-capture-one-releases/issues/new/choose) and we'll free it. A Mac deactivated in the portal stops publishing at its next license check; entering the key there activates it again.
+If you can't get to the old Mac any more, sign in to [Polar's customer portal](https://polar.sh/photopress/portal) with the email address you bought with and deactivate it there, or [ask for help](https://github.com/photopress-dev/photopress-capture-one-releases/issues/new/choose) and we'll free it. A Mac deactivated in the portal stops publishing at its next license check; entering the key there activates it again.
 
 ## New versions
 
