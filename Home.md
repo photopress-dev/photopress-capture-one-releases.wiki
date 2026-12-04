@@ -22,4 +22,4 @@ PhotoPress for Capture One publishes images from Capture One to WordPress websit
 
 - [Troubleshooting](Troubleshooting): common problems, and where the plugin's log is.
 - [Report a problem](https://github.com/photopress-dev/photopress-capture-one-releases/issues/new/choose)
-- [Download the latest release](https://github.com/photopress-dev/photopress-capture-one-releases/releases/latest)
+- [Download the latest release](https://updates.photopress.io/capture-one/download)

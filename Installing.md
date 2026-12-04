@@ -11,7 +11,7 @@
 
 ## Install
 
-1. Download the latest `PhotoPress-x.y.z.zip` from [Releases](https://github.com/photopress-dev/photopress-capture-one-releases/releases/latest).
+1. Download the latest `PhotoPress-x.y.z.zip` from the [latest release](https://updates.photopress.io/capture-one/download).
 2. Unzip it.
 3. Double-click **PhotoPress.coplugin**. Capture One installs it. You can also install it from **Capture One › Settings › Plugins**.
 4. Restart Capture One if it asks you to.
@@ -24,7 +24,7 @@ The plugin works for 14 days from first use. After that, publishing needs a [lic
 
 ## Updating
 
-The plugin tells you when a new version is out, in the Publish dialog and on the **License** tab, with a **Download** link. It checks about once a week, after you publish. Download and install the new version the same way. It replaces the old one, and keeps your websites, passwords, Publish options and license.
+The plugin tells you when a new version is out, in the Publish dialog and on the **License** tab, with a **Download** link. It checks at most once a day, after you publish. Download and install the new version the same way. It replaces the old one, and keeps your websites, passwords, Publish options and license.
 
 ## Uninstalling
 
