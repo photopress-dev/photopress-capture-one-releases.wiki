@@ -15,4 +15,9 @@
 **Help**
 - [Troubleshooting](Troubleshooting)
 - [Report a problem](https://github.com/photopress-dev/photopress-capture-one-releases/issues/new/choose)
-- [Releases](https://github.com/photopress-dev/photopress-capture-one-releases/releases)
+- [Releases](https://updates.photopress.io/capture-one/releases)
+
+**Legal**
+- [Terms of Use](https://photopress.io/terms/)
+- [Privacy Policy](https://photopress.io/privacy/)
+- [Refund Policy](https://photopress.io/refunds/)
